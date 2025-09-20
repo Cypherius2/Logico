@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Logico - Leading FMCG Distribution in Eswatini</title>
+    <meta name="description" content="Logico is the largest FMCG sales and distribution company in Eswatini, providing comprehensive supply chain solutions for over 1,500 customers.">
+    <meta name="keywords" content="FMCG, distribution, logistics, Eswatini, Swaziland, supply chain, warehousing">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Logico - Leading FMCG Distribution in Eswatini">
+    <meta property="og:description" content="The largest FMCG sales and distribution company in Eswatini">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.logico.co.sz">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="images/logico-original-logo.svg">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+    
+    <!-- Three.js for 3D effects -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen" class="loading-screen">
+        <div class="loading-content">
+            <div class="logo-container">
+                <img src="images/logico-original-logo.svg" alt="Logico Logo" class="loading-logo">
+            </div>
+            <div class="truck-animation">
+                <img src="images/truck-icon.png" alt="Delivery Truck" class="loading-truck">
+                <div class="road-line"></div>
+            </div>
+            <div class="loading-text">
+                <h2>Welcome to Logico</h2>
+                <p>Loading your logistics experience...</p>
+            </div>
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="images/logico-original-logo.svg" alt="Logico" class="logo">
+            </div>
+            
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link active">Home</a>
+                <a href="pages/who-we-are.html" class="nav-link">Who We Are</a>
+                <a href="pages/what-we-do.html" class="nav-link">What We Do</a>
+                <a href="pages/why-logico.html" class="nav-link">Why Logico</a>
+                <a href="pages/work-for-logico.html" class="nav-link">Work For Logico</a>
+                <a href="pages/contact-us.html" class="nav-link">Contact Us</a>
+            </div>
+            
+            <div class="nav-toggle" id="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-background">
+            <video autoplay muted loop playsinline class="hero-video">
+                <source src="videos/hero-background.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="container">
+                <div class="hero-text" data-aos="fade-up">
+                    <h1 class="hero-title">
+                        <span class="hero-title-line">Fast Moving Consumer Goods</span>
+                        <span class="hero-title-line highlight yellow-highlight">Sales & Distribution</span>
+                        <span class="hero-title-line">Excellence in <span class="yellow-highlight">Eswatini</span></span>
+                    </h1>
+                    <p class="hero-subtitle">
+                        We are the <span class="yellow-highlight">largest FMCG</span> service provider in Eswatini, delivering comprehensive 
+                        supply chain solutions to over <span class="yellow-highlight">1,500 customers</span> across all market segments.
+                    </p>
+                    <div class="hero-cta">
+                        <a href="pages/contact-us.html" class="btn btn-primary yellow-button">Get Started</a>
+                        <a href="pages/what-we-do.html" class="btn btn-secondary yellow-glow-hover">Our Services</a>
+                    </div>
+                </div>
+                <div class="hero-visual" data-aos="fade-left">
+                    <div class="floating-card enhanced-card">
+                        <div class="card-content">
+                            <h3><span class="yellow-highlight">21+</span> Years Experience</h3>
+                            <p>Trusted partner since 2003</p>
+                        </div>
+                    </div>
+                    <div class="floating-card enhanced-card">
+                        <div class="card-content">
+                            <h3><span class="yellow-highlight">1,500+</span> Customers</h3>
+                            <p>Serving all market segments</p>
+                        </div>
+                    </div>
+                    <div class="floating-card enhanced-card">
+                        <div class="card-content">
+                            <h3><span class="yellow-highlight">500+</span> Staff</h3>
+                            <p>Dedicated professionals</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- Services Overview -->
+    <section class="services-overview" data-aos="fade-up">
+        <div class="container">
+            <div class="section-header">
+                <h2>Comprehensive <span class="yellow-highlight">Supply Chain</span> Solutions</h2>
+                <p>From sales and merchandising to warehousing and distribution - <span class="yellow-highlight">we've got you covered</span></p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card yellow-glow-hover" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <path d="M20 16V7a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v9"></path>
+                            <path d="M4 16l2-2 4 4 4-4 4 4 2-2"></path>
+                        </svg>
+                    </div>
+                    <h3 class="yellow-glow-hover">Sales & Merchandising</h3>
+                    <p>Dedicated and syndicated services ensuring availability, visibility, and accurate pricing for brand growth.</p>
+                </div>
+                
+                <div class="service-card yellow-glow-hover" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <path d="M21 16V8a2 2 0 0 0-1-1.73L12 2 4 6.27A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73L12 22l8-4.27A2 2 0 0 0 21 16z"></path>
+                            <polyline points="3.29,7 12,12 20.71,7"></polyline>
+                            <line x1="12" y1="22" x2="12" y2="12"></line>
+                        </svg>
+                    </div>
+                    <h3 class="yellow-glow-hover">Warehousing</h3>
+                    <p>Multi-temperature facility with <span class="yellow-highlight">20,000m²</span> warehouse space and capacity for over <span class="yellow-highlight">10,000 pallets</span>.</p>
+                </div>
+                
+                <div class="service-card yellow-glow-hover" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <path d="M1 3h15l-1 7H3z"></path>
+                            <path d="M16 16a4 4 0 0 1-8 0"></path>
+                            <path d="M12 8v8"></path>
+                            <path d="M8 12l4-4 4 4"></path>
+                        </svg>
+                    </div>
+                    <h3 class="yellow-glow-hover">Distribution</h3>
+                    <p>Operating <span class="yellow-highlight">six days a week</span> with satellite-tracked fleet ensuring secure and timely deliveries.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- #THELOGICOWAY Section -->
+    <section class="thelogicoway" data-aos="fade-up">
+        <div class="container">
+            <div class="logicoway-header">
+                <h2>#THELOGICOWAY</h2>
+                <p class="logicoway-intro">
+                    Everything we do, we do the Logico way. This is our blueprint for our approach to our business 
+                    and to all of our stakeholders, clients and customers. It encompasses our why, our how and our values.
+                </p>
+            </div>
+            
+            <div class="logicoway-content">
+                <div class="logicoway-pillars">
+                    <div class="pillar-item enhanced-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="pillar-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path>
+                            </svg>
+                        </div>
+                        <h3>Our Why</h3>
+                        <p>To be the most preferred and most trusted regional brand, delivering value-driven service excellence.</p>
+                    </div>
+                    
+                    <div class="pillar-item enhanced-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="pillar-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <path d="M9 11H1v3h8v3l5-4-5-4v2z"></path>
+                                <path d="M22 12l-5 4v-2h-8v-4h8V8l5 4z"></path>
+                            </svg>
+                        </div>
+                        <h3>Our How</h3>
+                        <p>Proud, progressive and passionate people delivering value to all stakeholders through innovation, people empowerment, and effective management systems.</p>
+                    </div>
+                    
+                    <div class="pillar-item enhanced-card" data-aos="fade-up" data-aos-delay="300">
+                        <div class="pillar-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                <circle cx="9" cy="7" r="4"></circle>
+                                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                            </svg>
+                        </div>
+                        <h3>Our Values</h3>
+                        <p>Integrity, teamwork, innovation, and excellence in everything we do for our customers and communities.</p>
+                    </div>
+                </div>
+                
+                <div class="logicoway-visual" data-aos="fade-up" data-aos-delay="400">
+                    <div class="values-image-container">
+                        <img src="images/2022_09_20_2678__JHD7052.jpg" alt="Logico Team Collaboration - Our Values in Action" class="values-image">
+                        <div class="values-overlay">
+                            <div class="values-stats">
+                                <div class="value-stat">
+                                    <span class="stat-number">21+</span>
+                                    <span class="stat-label">Years Experience</span>
+                                </div>
+                                <div class="value-stat">
+                                    <span class="stat-number">500+</span>
+                                    <span class="stat-label">Team Members</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partner Brands -->
+    <section class="partners" data-aos="fade-up">
+        <div class="container">
+            <div class="section-header">
+                <h2>Trusted Partner Brands</h2>
+                <p>We proudly represent leading brands across various categories</p>
+            </div>
+            
+            <div class="partners-carousel">
+                <div class="partner-item">
+                    <img src="partner-logos/fairfield-dairy.jpg" alt="Fairfield Dairy" class="partner-logo">
+                </div>
+                <div class="partner-item">
+                    <img src="partner-logos/imana.jpg" alt="Imana" class="partner-logo">
+                </div>
+                <div class="partner-item">
+                    <img src="partner-logos/jde.jpg" alt="JDE" class="partner-logo">
+                </div>
+                <div class="partner-item">
+                    <img src="partner-logos/lucky-star.png" alt="Lucky Star" class="partner-logo">
+                </div>
+                <div class="partner-item">
+                    <img src="partner-logos/joekels.jpg" alt="Joekels" class="partner-logo">
+                </div>
+                <div class="partner-item">
+                    <img src="partner-logos/kelloggs.jpg" alt="Kelloggs" class="partner-logo">
+                </div>
+                <div class="partner-item">
+                    <img src="partner-logos/kfc.jpg" alt="KFC" class="partner-logo">
+                </div>
+                <div class="partner-item">
+                    <img src="partner-logos/lion.jpg" alt="Lion" class="partner-logo">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Eswatini Retailers Section -->
+    <section class="eswatini-retailers" data-aos="fade-up">
+        <div class="container">
+            <div class="section-header">
+                <h2>Eswatini Retailers</h2>
+                <p>We service over 1,500 customers with a wide range of products</p>
+            </div>
+            
+            <div class="retailers-content">
+                <div class="retailers-description">
+                    <p class="retailers-intro">
+                        As a turnkey service provider, we ensure all brands are treated with the care and respect they deserve. 
+                        Our comprehensive distribution network reaches every corner of Eswatini, serving major retail chains and 
+                        independent stores alike.
+                    </p>
+                </div>
+                
+                <div class="retailers-grid-enhanced">
+                    <div class="retailer-card retailer-enhanced-card boxer-card" data-aos="zoom-in" data-aos-delay="100">
+                        <div class="retailer-logo">
+                            <img src="imgs/boxer-supermarkets-official-logo-red-circle.jpg" alt="Boxer Supermarkets Logo">
+                        </div>
+                        <span class="retailer-title">Boxer Supermarkets</span>
+                        <p class="retailer-description">Leading discount retail chain serving communities across Eswatini</p>
+                        <div class="retailer-glow"></div>
+                    </div>
+                    
+                    <div class="retailer-card retailer-enhanced-card ok-foods-card" data-aos="zoom-in" data-aos-delay="150">
+                        <div class="retailer-logo">
+                            <img src="imgs/ok_foods_official_logo_south_africa_brand.png" alt="OK Food Stores Logo">
+                        </div>
+                        <span class="retailer-title">OK Food Stores</span>
+                        <p class="retailer-description">Convenient neighborhood stores providing essential groceries and household items</p>
+                        <div class="retailer-glow"></div>
+                    </div>
+                    
+                    <div class="retailer-card retailer-enhanced-card shoprite-card" data-aos="zoom-in" data-aos-delay="200">
+                        <div class="retailer-logo">
+                            <img src="imgs/shoprite_official_logo_africa_brand.jpg" alt="Shoprite Logo">
+                        </div>
+                        <span class="retailer-title">Shoprite</span>
+                        <p class="retailer-description">Africa's largest food retailer offering quality products at affordable prices</p>
+                        <div class="retailer-glow"></div>
+                    </div>
+                    
+                    <div class="retailer-card retailer-enhanced-card pick-n-pay-card" data-aos="zoom-in" data-aos-delay="250">
+                        <div class="retailer-logo">
+                            <img src="imgs/pick-n-pay-official-logo-south-africa.png" alt="Pick n Pay Logo">
+                        </div>
+                        <span class="retailer-title">Pick 'n Pay</span>
+                        <p class="retailer-description">Premium supermarket chain focusing on fresh produce and quality groceries</p>
+                        <div class="retailer-glow"></div>
+                    </div>
+                    
+                    <div class="retailer-card retailer-enhanced-card spar-card" data-aos="zoom-in" data-aos-delay="300">
+                        <div class="retailer-logo">
+                            <img src="imgs/spar_supermarket_official_logo.png" alt="Spar Logo">
+                        </div>
+                        <span class="retailer-title">Spar</span>
+                        <p class="retailer-description">Community-focused retailer providing convenience and value to local customers</p>
+                        <div class="retailer-glow"></div>
+                    </div>
+                </div>
+                
+                <div class="retailers-visual" data-aos="fade-up" data-aos-delay="600">
+                    <div class="visual-content">
+                        <img src="additional-images/fmcg_products_supermarket_aisle_warehouse_store.jpg" alt="FMCG Products in Supermarket" class="retailers-image">
+                        <div class="visual-overlay">
+                            <div class="visual-stats">
+                                <div class="stat-item">
+                                    <span class="stat-number">1,500+</span>
+                                    <span class="stat-label">Customers Served</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-number">100%</span>
+                                    <span class="stat-label">Market Coverage</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What We Do Showcase -->
+    <section class="what-we-do-showcase" data-aos="fade-up">
+        <div class="container">
+            <div class="section-header">
+                <h2>What We Do</h2>
+                <p>Comprehensive FMCG solutions tailored for the Eswatini market</p>
+            </div>
+            
+            <div class="showcase-content">
+                <div class="showcase-visual" data-aos="fade-right">
+                    <div class="showcase-image-container">
+                        <img src="additional-images/logico-operations.jpg" alt="Logico Operations" class="showcase-image">
+                        <div class="showcase-overlay">
+                            <div class="overlay-badge">
+                                <span class="badge-text">Excellence in Operations</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="showcase-details" data-aos="fade-left">
+                    <div class="detail-grid">
+                        <div class="detail-card">
+                            <div class="detail-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                    <path d="M20 16V7a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v9"></path>
+                                    <path d="M4 16l2-2 4 4 4-4 4 4 2-2"></path>
+                                </svg>
+                            </div>
+                            <h3>Sales & Merchandising</h3>
+                            <p>Specialized dedicated and syndicated services ensuring availability, visibility, and accurate pricing for brand growth across all retail channels.</p>
+                            <ul>
+                                <li>Key accounts covered 7 days a week</li>
+                                <li>Permanent merchandisers in key stores</li>
+                                <li>Field marketing capabilities</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="detail-card">
+                            <div class="detail-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                    <path d="M21 16V8a2 2 0 0 0-1-1.73L12 2 4 6.27A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73L12 22l8-4.27A2 2 0 0 0 21 16z"></path>
+                                </svg>
+                            </div>
+                            <h3>Warehousing</h3>
+                            <p>Multi-temperature warehouse with 20,000m² space, meticulously structured and managed by a comprehensively trained team.</p>
+                            <ul>
+                                <li>13,000m² paved yard area</li>
+                                <li>10,350 total pallet capacity</li>
+                                <li>Multi-temperature storage</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="detail-card">
+                            <div class="detail-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                    <path d="M1 3h15l-1 7H3z"></path>
+                                    <path d="M16 16a4 4 0 0 1-8 0"></path>
+                                    <path d="M12 8v8"></path>
+                                </svg>
+                            </div>
+                            <h3>Distribution</h3>
+                            <p>Operating six days a week with Nominated Delivery Day system, ensuring accurate on-time deliveries with satellite-tracked fleet.</p>
+                            <ul>
+                                <li>Maximum 48-hour delivery guarantee</li>
+                                <li>Satellite tracking on all vehicles</li>
+                                <li>Drop-shipment & cross-docking</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="showcase-cta">
+                        <a href="pages/what-we-do.html" class="btn btn-primary">Learn More About Our Services</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta" data-aos="fade-up">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Partner with Eswatini's Leading FMCG Distributor?</h2>
+                <p>Join over 1,500 satisfied customers who trust Logico for their supply chain needs</p>
+                <div class="cta-buttons">
+                    <a href="pages/contact-us.html" class="btn btn-primary">Contact Us Today</a>
+                    <a href="pages/work-for-logico.html" class="btn btn-secondary">Join Our Team</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="images/logico-original-logo.svg" alt="Logico">
+                    </div>
+                    <p>The largest FMCG service provider in Eswatini, delivering excellence through innovation and dedication.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="pages/who-we-are.html">Who We Are</a></li>
+                        <li><a href="pages/what-we-do.html">What We Do</a></li>
+                        <li><a href="pages/why-logico.html">Why Logico</a></li>
+                        <li><a href="pages/work-for-logico.html">Careers</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Services</h3>
+                    <ul>
+                        <li><a href="#">Sales & Merchandising</a></li>
+                        <li><a href="#">Warehousing</a></li>
+                        <li><a href="#">Distribution</a></li>
+                        <li><a href="#">Supply Chain</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <div class="contact-info">
+                        <p>Plot 764 King Mswati III Ave<br>Matsapha M202, Eswatini</p>
+                        <p>Phone: (+268) 2517 8000</p>
+                        <p>Email: info@logico.co.sz</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Logico. All rights reserved. | Delivering excellence since 2003</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What We Do - Test - Logico</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <style>
+        /* Override AOS to make everything visible */
+        [data-aos] {
+            opacity: 1 !important;
+            transform: none !important;
+        }
+        
+        .test-section {
+            margin: 50px 0;
+            padding: 30px;
+            border: 2px solid #ddd;
+            border-radius: 10px;
+            background: #f9f9f9;
+        }
+        
+        .test-title {
+            color: #1E40AF;
+            margin-bottom: 20px;
+            font-size: 24px;
+        }
+        
+        .test-image {
+            max-width: 100%;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        
+        .image-info {
+            margin-top: 10px;
+            color: #666;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body class="what-we-do">
+    <div class="container" style="margin-top: 50px;">
+        <h1 style="text-align: center; color: #1E40AF; margin-bottom: 50px;">Logico Images Test Page</h1>
+        
+        <div class="test-section">
+            <h2 class="test-title">Test 1: Client Testimonial Image</h2>
+            <div class="service-features-visual">
+                <img src="../images/488944662_1211981714262911_2870373237594601199_n.jpg" 
+                     alt="Client testimonial highlighting Logico as best distribution agent" 
+                     class="testimonial-image test-image">
+            </div>
+            <div class="image-info">Path: ../images/488944662_1211981714262911_2870373237594601199_n.jpg</div>
+        </div>
+        
+        <div class="test-section">
+            <h2 class="test-title">Test 2: Operations Excellence Image</h2>
+            <div class="excellence-operations-image">
+                <img src="../images/482247546_1182048977256185_783856414615662445_n.jpg" 
+                     alt="Logico fleet operations showing multiple trucks and distribution facility" 
+                     class="operations-showcase-img test-image">
+            </div>
+            <div class="image-info">Path: ../images/482247546_1182048977256185_783856414615662445_n.jpg</div>
+        </div>
+        
+        <div class="test-section">
+            <h2 class="test-title">Test 3: Fleet Operations Image</h2>
+            <img src="../images/484499241_1194062376054845_1948988190362602529_n.jpg" 
+                 alt="Fleet Operations" 
+                 class="test-image">
+            <div class="image-info">Path: ../images/484499241_1194062376054845_1948988190362602529_n.jpg</div>
+        </div>
+        
+        <div class="test-section">
+            <h2 class="test-title">Test 4: Temperature Zones Image</h2>
+            <img src="../images/486618561_1201486111979138_3344068190735504335_n.jpg" 
+                 alt="Temperature Zones" 
+                 class="test-image">
+            <div class="image-info">Path: ../images/486618561_1201486111979138_3344068190735504335_n.jpg</div>
+        </div>
+        
+        <div class="test-section">
+            <h2 class="test-title">Test 5: Competitive Edge Background Image</h2>
+            <img src="../images/531087786_1325548402906241_4600139987924368070_n.jpg" 
+                 alt="Competitive Edge" 
+                 class="test-image">
+            <div class="image-info">Path: ../images/531087786_1325548402906241_4600139987924368070_n.jpg</div>
+        </div>
+        
+        <div class="test-section">
+            <h2 class="test-title">Test 6: Hero Background Image</h2>
+            <img src="../images/LogicoTruck3.jpg" 
+                 alt="Logico Truck 3" 
+                 class="test-image">
+            <div class="image-info">Path: ../images/LogicoTruck3.jpg</div>
+        </div>
+        
+        <div class="test-section">
+            <h2 class="test-title">Test 7: Impact Container Image</h2>
+            <img src="../images/impactcontainerimg.png" 
+                 alt="Impact Container" 
+                 class="test-image">
+            <div class="image-info">Path: ../images/impactcontainerimg.png</div>
+        </div>
+    </div>
+    
+    <script>
+        // Test if images load successfully
+        document.querySelectorAll('.test-image').forEach((img, index) => {
+            img.onload = function() {
+                console.log(`Image ${index + 1} loaded successfully: ${this.src}`);
+                this.parentNode.parentNode.style.borderColor = 'green';
+                this.parentNode.parentNode.querySelector('.test-title').style.color = 'green';
+            };
+            
+            img.onerror = function() {
+                console.error(`Image ${index + 1} failed to load: ${this.src}`);
+                this.parentNode.parentNode.style.borderColor = 'red';
+                this.parentNode.parentNode.querySelector('.test-title').style.color = 'red';
+                this.alt = 'ERROR: Image failed to load - ' + this.src;
+            };
+        });
+    </script>
+</body>
+</html>

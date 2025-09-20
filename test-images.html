@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Test - Logico</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f5f5f5;
+        }
+        .test-image {
+            margin: 20px 0;
+            padding: 20px;
+            border: 2px solid #ddd;
+            background-color: white;
+            border-radius: 8px;
+        }
+        .test-image img {
+            max-width: 400px;
+            height: 200px;
+            object-fit: cover;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        .image-info {
+            margin-top: 10px;
+            color: #666;
+            font-size: 14px;
+        }
+        .error-msg {
+            color: red;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <h1>Logico Website - Image Loading Test</h1>
+    
+    <div class="test-image">
+        <h3>Hero Background - What We Do Page</h3>
+        <img src="images/LogicoTruck3.jpg" alt="Logico Truck 3" onerror="this.parentNode.querySelector('.image-info').innerHTML='<span class=error-msg>ERROR: Image failed to load</span>'">
+        <div class="image-info">Path: images/LogicoTruck3.jpg</div>
+    </div>
+    
+    <div class="test-image">
+        <h3>Client Testimonial Image</h3>
+        <img src="images/488944662_1211981714262911_2870373237594601199_n.jpg" alt="Client Testimonial" onerror="this.parentNode.querySelector('.image-info').innerHTML='<span class=error-msg>ERROR: Image failed to load</span>'">
+        <div class="image-info">Path: images/488944662_1211981714262911_2870373237594601199_n.jpg</div>
+    </div>
+    
+    <div class="test-image">
+        <h3>Operations Excellence Image</h3>
+        <img src="images/482247546_1182048977256185_783856414615662445_n.jpg" alt="Operations Excellence" onerror="this.parentNode.querySelector('.image-info').innerHTML='<span class=error-msg>ERROR: Image failed to load</span>'">
+        <div class="image-info">Path: images/482247546_1182048977256185_783856414615662445_n.jpg</div>
+    </div>
+    
+    <div class="test-image">
+        <h3>Fleet Operations Image</h3>
+        <img src="images/484499241_1194062376054845_1948988190362602529_n.jpg" alt="Fleet Operations" onerror="this.parentNode.querySelector('.image-info').innerHTML='<span class=error-msg>ERROR: Image failed to load</span>'">
+        <div class="image-info">Path: images/484499241_1194062376054845_1948988190362602529_n.jpg</div>
+    </div>
+    
+    <div class="test-image">
+        <h3>Competition Edge Background</h3>
+        <img src="images/531087786_1325548402906241_4600139987924368070_n.jpg" alt="Competitive Edge" onerror="this.parentNode.querySelector('.image-info').innerHTML='<span class=error-msg>ERROR: Image failed to load</span>'">
+        <div class="image-info">Path: images/531087786_1325548402906241_4600139987924368070_n.jpg</div>
+    </div>
+    
+    <div class="test-image">
+        <h3>Impact Container Image</h3>
+        <img src="images/impactcontainerimg.png" alt="Impact Container" onerror="this.parentNode.querySelector('.image-info').innerHTML='<span class=error-msg>ERROR: Image failed to load</span>'">
+        <div class="image-info">Path: images/impactcontainerimg.png</div>
+    </div>
+
+    <script>
+        // Test if images load and provide feedback
+        document.querySelectorAll('.test-image img').forEach(img => {
+            img.onload = function() {
+                this.parentNode.querySelector('.image-info').innerHTML += ' - <span style="color: green; font-weight: bold;">✓ LOADED SUCCESSFULLY</span>';
+            };
+        });
+    </script>
+</body>
+</html>

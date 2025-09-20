@@ -1,0 +1,20 @@
+{
+    "name": "logico/job-application-system",
+    "description": "Job application system for Logico website with PHPMailer support",
+    "type": "project",
+    "require": {
+        "phpmailer/phpmailer": "^6.8"
+    },
+    "require-dev": {},
+    "autoload": {
+        "psr-4": {}
+    },
+    "scripts": {
+        "post-install-cmd": [
+            "echo 'PHPMailer installed successfully!'"
+        ]
+    },
+    "config": {
+        "optimize-autoloader": true
+    }
+}
